@@ -29,3 +29,6 @@ eval/
 
 # Draft: Garvey Wrapped, not reviewed (design kit 2026-11-21, roadmap 1)
 public/wrapped/
+
+# Working posters: already kept out of git, never deployed
+public/posters/
