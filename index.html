@@ -4,9 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>The Voyage Departs in '27: A Preview · Marcus Garvey Living Archive</title>
-<meta name="description" content="A preview of the Marcus Garvey Living Archive, an immersive cultural heritage experience by Radical Imagination. Explore the SS Yarmouth, the UNIA and the founding of the Black Star Line.">
-<meta name="author" content="Radical Imagination">
+<title>The Voyage: A Preview · Marcus Garvey Living Archive</title>
+<meta name="description" content="A preview of the Marcus Garvey Living Archive, an immersive cultural heritage experience by Black Star Archive × Radical Imagination. Explore the SS Yarmouth, the UNIA and the founding of the Black Star Line.">
+<meta name="author" content="Black Star Archive × Radical Imagination">
+<link rel="icon" href="data:,">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0a0506">
 <link rel="canonical" href="https://garvey.radicalimagination.xyz/">
@@ -15,26 +16,26 @@
 <meta property="og:site_name" content="Marcus Garvey Living Archive">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://garvey.radicalimagination.xyz/">
-<meta property="og:title" content="The Voyage Departs in '27: A Preview · Marcus Garvey Living Archive">
-<meta property="og:description" content="A preview of the Marcus Garvey Living Archive, an immersive cultural heritage experience by Radical Imagination.">
-<meta property="og:image" content="https://garvey.radicalimagination.xyz/public/images/unia_parade_1920.jpg">
-<meta property="og:image:alt" content="The 1920 UNIA Parade in Harlem, UNIA members marching with flags, the mass movement behind the Black Star Line.">
+<meta property="og:title" content="The Voyage: A Preview · Marcus Garvey Living Archive">
+<meta property="og:description" content="A preview of the Marcus Garvey Living Archive, an immersive cultural heritage experience by Black Star Archive × Radical Imagination.">
+<meta property="og:image" content="https://garvey.radicalimagination.xyz/public/images/ss_yarmouth_1923.jpg">
+<meta property="og:image:alt" content="Postcard, c. 1920: the SS Yarmouth crowded with passengers, captioned Yarmouth, owned and manned by colored men, with an inset portrait of Capt. Cockburn.">
 <meta property="og:locale" content="en_US">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Voyage Departs in '27: A Preview · Marcus Garvey Living Archive">
-<meta name="twitter:description" content="An immersive cultural heritage experience by Radical Imagination.">
-<meta name="twitter:image" content="https://garvey.radicalimagination.xyz/public/images/unia_parade_1920.jpg">
+<meta name="twitter:title" content="The Voyage: A Preview · Marcus Garvey Living Archive">
+<meta name="twitter:description" content="An immersive cultural heritage experience by Black Star Archive × Radical Imagination.">
+<meta name="twitter:image" content="https://garvey.radicalimagination.xyz/public/images/ss_yarmouth_1923.jpg">
 
 <!-- Schema.org / JSON-LD : WebPage about Marcus Garvey -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "The Voyage Departs in '27 — A Preview",
+  "name": "The Voyage: A Preview",
   "url": "https://garvey.radicalimagination.xyz/",
-  "description": "A preview of the Marcus Garvey Living Archive, an immersive cultural heritage experience by Radical Imagination.",
+  "description": "A preview of the Marcus Garvey Living Archive, an immersive cultural heritage experience by Black Star Archive × Radical Imagination.",
   "inLanguage": "en-US",
   "isPartOf": {
     "@type": "WebSite",
@@ -48,7 +49,7 @@
     "birthDate": "1887-08-17",
     "deathDate": "1940-06-10",
     "nationality": "Jamaican",
-    "description": "Jamaican-born Pan-African leader, founder of the Universal Negro Improvement Association (UNIA) and the Black Star Line. The largest mass movement of African-descended people in the 20th century.",
+    "description": "Jamaican-born Pan-African leader, founder of the Universal Negro Improvement Association (UNIA) and the Black Star Line.",
     "sameAs": [
       "https://en.wikipedia.org/wiki/Marcus_Garvey",
       "https://www.wikidata.org/wiki/Q188384"
@@ -69,14 +70,12 @@
   "@context": "https://schema.org",
   "@type": "CreativeWork",
   "name": "Marcus Garvey Living Archive",
-  "alternateName": "Black Star Archive",
   "url": "https://garvey.radicalimagination.xyz/",
   "description": "An immersive cultural heritage experience exploring Marcus Garvey, the UNIA, and the Black Star Line. Includes a Small Archive Model (SAM) of 240 passages, photographs, surveillance documents, and audio.",
-  "creator": {
-    "@type": "Organization",
-    "name": "Radical Imagination",
-    "url": "https://radicalimagination.xyz"
-  },
+  "creator": [
+    { "@type": "Organization", "name": "Black Star Archive", "url": "https://blackstarchive.com" },
+    { "@type": "Organization", "name": "Radical Imagination", "url": "https://radicalimagination.xyz" }
+  ],
   "about": [
     "Marcus Garvey",
     "Universal Negro Improvement Association",
@@ -84,7 +83,7 @@
     "Pan-Africanism",
     "Harlem Renaissance"
   ],
-  "inLanguage": ["en", "es", "ht", "ar"]
+  "inLanguage": "en"
 }
 </script>
 
@@ -514,18 +513,6 @@
     animation: cursor-blink 0.9s infinite;
   }
 
-  .letter-signature {
-    font-family: 'Rock Salt', cursive;
-    font-weight: 400;
-    font-size: clamp(15px, 4.2vw, 22px);
-    color: #4a2310;
-    text-align: right;
-    margin-top: 20px;
-    opacity: 0;
-    transition: opacity 2s ease 0.3s;
-  }
-  .letter-signature.visible { opacity: 1; }
-
   /* ============================================================
      PHONOGRAPH HORN — the single audible voice, visualized
      ============================================================ */
@@ -636,18 +623,6 @@
     transition: opacity 2s ease, transform 2s ease;
   }
   .final .voyage.show { opacity: 1; transform: translateY(0); }
-  .final .grab {
-    font-family: 'Alfa Slab One', serif;
-    font-weight: 400;
-    font-size: 56px;
-    line-height: 1;
-    color: var(--gold);
-    margin-top: 20px;
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 2s ease 0.8s, transform 2s ease 0.8s;
-  }
-  .final .grab.show { opacity: 1; transform: translateY(0); }
   .final .ship-reveal {
     margin-top: 40px;
     width: 520px;
@@ -677,27 +652,21 @@
     text-align: center;
     letter-spacing: 0.5px;
   }
-  .final .date {
+  .final .doors { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
+  .final .doors a {
     font-family: 'Oswald', sans-serif;
-    font-weight: 600;
-    font-size: 14px;
-    letter-spacing: 5px;
-    text-transform: uppercase;
-    color: #9a8f7f;
-    margin-top: 32px;
-    opacity: 0;
-    transition: opacity 2s ease;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--cream);
+    text-decoration: none;
+    padding: 13px 20px;
+    border: 1px solid var(--red);
+    background: rgba(200, 16, 46, 0.25);
   }
-  .final .date.show { opacity: 1; }
-  .final .date em {
-    font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
-    font-size: 17px;
-    text-transform: none;
-    letter-spacing: 1px;
-    color: var(--gold);
-    font-weight: 500;
-  }
+  .final .doors a:hover, .final .doors a:focus-visible { background: var(--red); }
+  .final .made-by { margin-top: 16px; font-family: 'Oswald', sans-serif; font-weight: 500; font-size: 14px; color: var(--gold); }
+  .final .doors, .final .made-by { opacity: 0; visibility: hidden; transition: opacity 2s ease; }
+  .final .doors.show, .final .made-by.show { opacity: 1; visibility: visible; }
 
   /* ============================================================
      PROGRESS BAR (dev only)
@@ -819,7 +788,7 @@
      SOURCE DISCLOSURE LAYER — the source is the form
      Added 2026-04-11 in response to Cultural Validator findings.
      Every archival object gets a visible line of provenance, and
-     the FBI panel types a verbatim Bureau report (composite memo removed 2026-10-10).
+     the FBI panel types an excerpt from a real Bureau report (composite memo removed 2026-10-10).
      ============================================================ */
   .fbi-reconstruction-tag {
     font-family: 'Oswald', sans-serif;
@@ -891,38 +860,75 @@
     text-transform: uppercase;
     color: rgba(212, 168, 67, 0.55);
   }
-  /* ============ MOBILE (375px phone) ============ */
-  @media (max-width: 600px) {
-    /* Gate / hero */
+  /* ============ 2026-12-31: readable credits, nothing overlapping ============ */
+  .start-btn { cursor: pointer; }
+  .gate .overline, .scene-label .eyebrow { color: #ff7a88; font-size: 13px; }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .stage { animation: none; } /* drift the photo, not the buttons */
+  .plane-crowd img { animation: camera-drift 60s ease-in-out infinite alternate; }
+  .fbi-header { color: #a9a9a9; font-size: 11px; letter-spacing: 1.5px; }
+  .fbi-header .file-no, .fbi-real-scan .scan-caption { color: #ff7a88; }
+  .fbi-header .file-no { white-space: nowrap; margin-left: 12px; }
+  .fbi-reconstruction-tag { font-size: 11px; letter-spacing: 0.5px; text-transform: none; opacity: 1; }
+  .fbi-real-scan .scan-caption { font-size: 11px; }
+  .fbi-real-scan .scan-caption em { font-size: 14px; color: #c9c0b0; }
+  .fbi-real-scan img { min-height: 0; }
+  .fbi-paper { overflow-y: auto; }
+  .letter-context { display: block; margin-top: 4px; }
+  .letter-header { font-size: 15px; color: #4a2310; }
+  .letter-source { font-size: 13px; color: #4a2310; opacity: 1; }
+  .phono-label, .phono-label em { font-size: 12px; opacity: 1; color: #c9c0b0; }
+  .parade-credit { bottom: 32px; max-width: 290px; font-size: 11px; letter-spacing: 0.5px; color: #e3bd62; z-index: 15; text-shadow: 0 1px 6px #000; }
+  .parade-credit em { font-size: 14px; color: #e6dfd2; }
+  .captions { bottom: 56px; max-width: 520px; font-size: 20px; z-index: 45; }
+  .captions .speaker { font-size: 11px; letter-spacing: 0.5px; opacity: 1; text-transform: none; }
+  .keyboard-hint { z-index: 46; pointer-events: auto; bottom: 12px; }
+  .keyboard-hint button { font: 500 13px 'Oswald', sans-serif; color: var(--cream); background: rgba(0,0,0,0.6); border: 1px solid rgba(240,235,225,0.5); padding: 6px 14px; cursor: pointer; }
+  .fbi-layer { top: 6%; height: auto; max-height: none; bottom: 210px; }
+  .letter-layer { top: 5%; max-height: none; bottom: 150px; }
+  .letter-paper { padding: 20px 28px; font-size: 13px; line-height: 1.55; max-height: 100%; overflow-y: auto; }
+  .final { padding: 20px 16px 150px; }
+  .final.visible { pointer-events: auto; }
+  .final .voyage { font-size: clamp(34px, 5vw, 60px); }
+  .final .ship-reveal { margin-top: 18px; width: min(440px, 88vw, 48vh); }
+  .final .ship-reveal .ship-caption { font-size: 17px; margin-top: 10px; color: #d8cfbf; }
+  .final .ship-reveal .ship-source { font-size: 12px; letter-spacing: 0.3px; text-transform: none; color: #c9b27a; }
+
+  @media (max-width: 900px), (max-height: 600px) {
     .gate h1 { font-size: 52px; }
-    .gate .sub { font-size: 17px; max-width: 90vw; }
-
-    /* Scenes + panels */
-    .scene-panel,
-    .scene-text { max-width: 92vw !important; width: auto !important; padding: 16px !important; }
-
-    /* Fixed-width containers → fluid */
-    .phonograph-card,
-    .letter-container,
-    .fbi-panel { width: 92vw !important; max-width: 400px !important; }
-
-    /* Image frames */
-    img, .ship-reveal { max-width: 92vw !important; }
-
-    /* Final section */
-    .final .voyage { font-size: 52px; }
-    .final .grab { font-size: 38px; }
-    .final .ship-reveal { width: 92vw; }
-
-    /* Generic overflows */
-    body { overflow-x: hidden; }
-    * { max-width: 100vw; }
+    .gate .overline { letter-spacing: 2px; }
+    .gate .sub { font-size: 19px; max-width: 90vw; }
+    .scene-label { top: 24px; left: 20px; right: 20px; }
+    .plane-crowd { margin-top: -6%; }
+    .plane-sky { top: -20%; height: 140%; margin-top: 0; }
+    .parade-credit { top: 130px; bottom: auto; left: 20px; }
+    .fbi-layer, .letter-layer { left: 4vw; right: 4vw; top: 20px; bottom: 176px; width: auto; max-width: none; transform: none; }
+    .fbi-paper, .letter-paper { padding: 16px 18px; }
+    .stage.letter-turn .fbi-layer, .stage:not(.letter-turn) .letter-layer { opacity: 0 !important; visibility: hidden; }
+    .phonograph { width: 44px; height: 44px; right: 12px; bottom: 8px; }
+    .phono-label { display: none; }
+    .stage.letter-turn .parade-credit { opacity: 0; }
+    .captions { width: 92%; font-size: 18px; bottom: 60px; }
+    .final { padding-bottom: 170px; }
+    .final .doors { margin-top: 14px; gap: 8px; }
+    .final .doors a { padding: 11px 14px; font-size: 14px; }
+    .final .ship-reveal { width: min(88vw, 36vh); }
+    .final .ship-reveal .ship-caption { font-size: 15px; }
   }
-
-  @media (max-width: 420px) {
-    .gate h1 { font-size: 42px; }
-    .final .voyage { font-size: 42px; }
-    .final .grab { font-size: 32px; }
+  @media (max-width: 900px) and (max-height: 700px) {
+    .final { padding-top: 10px; padding-bottom: 130px; }
+    .final .voyage { font-size: 28px; }
+    .final .ship-reveal { width: min(88vw, 30vh); margin-top: 8px; }
+    .final .ship-reveal .ship-caption { width: 88vw; margin-left: calc(50% - 44vw); font-size: 14px; }
+    .final .made-by { margin-top: 8px; }
+  }
+  @media (max-height: 500px) and (orientation: landscape) {
+    .captions { bottom: 46px; }
+    .final { display: grid; grid-template-columns: auto auto; align-content: center; column-gap: 28px; padding-bottom: 110px; }
+    .final .ship-reveal { grid-row: 1 / 4; grid-column: 1; width: 250px; margin: 0; }
+    .final .ship-reveal img { width: auto; max-height: 36vh; }
+    .final .ship-reveal .ship-caption { width: auto; margin: 4px 0 0; font-size: 13px; line-height: 1.2; }
+    .final .ship-reveal .ship-source { font-size: 11px; margin-top: 2px; }
   }
 </style>
 </head>
@@ -942,13 +948,13 @@
 
 <!-- Gate overlay — click to start (required for audio autoplay) -->
 <div class="gate" id="gate">
-  <div class="overline">★ SS Yarmouth · October 31, 1919 ★</div>
+  <div class="overline">★ The Black Star Line · 1919 ★</div>
   <h1>The Voyage</h1>
   <div class="sub">
     A preview of <em>The Marcus Garvey Living Archive</em>.<br>
-    The source is the form. Click to begin.
+    Four minutes, with Garvey's own recorded voice.
   </div>
-  <div class="start-btn">▸ Enter</div>
+  <button type="button" class="start-btn">▸ Enter</button>
 </div>
 
 <!-- Pan-African flag bars -->
@@ -967,21 +973,21 @@
   <!-- The early scene is carried by sky gradient + parade crowd + foreground vignette -->
 
   <div class="plane plane-crowd" id="plane-crowd">
-    <img src="public/images/unia_parade_1920.jpg" alt="UNIA parade, Harlem, 1920 or 1924 (date disputed): marchers and a car with a sign reading The New Negro Has No Fear">
+    <img src="public/images/unia_parade_1920.jpg" alt="UNIA parade, Harlem, August 2, 1920: a crowd in straw hats and a car with a sign reading The New Negro Has No Fear">
   </div>
 
   <div class="plane plane-foreground"></div>
 
   <!-- Scene label -->
   <div class="scene-label" id="scene-label">
-    <div class="eyebrow">★ New York · Autumn 1919 ★</div>
-    <div class="title">The S.S. Yarmouth, first ship of the Black Star Line, departs</div>
+    <div class="eyebrow">★ Harlem · August 2, 1920 ★</div>
+    <div class="title">The UNIA parades at 135th Street and Lenox Avenue</div>
   </div>
 
   <!-- Parade photo provenance credit — persists while the crowd plane is visible -->
   <div class="parade-credit" id="parade-credit">
-    ★ UNIA Parade · Harlem · 1920 or 1924 (date disputed) ★
-    <em>Photograph · archive of record unconfirmed · commercial copies credit Everett Collection</em>
+    ★ UNIA Parade, organized in Harlem, 1920 ★
+    <em>James Van Der Zee, Guarantee Photo Studio. Schomburg Center for Research in Black Culture, Photographs and Prints Division, The New York Public Library.</em>
   </div>
 
   <!-- FBI surveillance layer — cold typewriter on dark gray -->
@@ -995,19 +1001,18 @@
             <span class="file-no">190-1781-6</span>
           </div>
           <div class="fbi-reconstruction-tag">
-            Primary source · verbatim<br>
-            Agent Andrew M. Battle · 3 July 1923 · FBI Vault, section 5A, p. 16<br>
-            Tap panel for a second real page: W. J. Burns, Director, October 1921
+            Primary source · excerpt, cuts marked . . .<br>
+            Andrew M. Battle, 3 July 1923, on a meeting of 1 July · FBI Vault, section 5A, PDF p. 16
           </div>
           <div class="fbi-body" id="fbi-body"></div>
         </div>
       </div>
       <div class="fbi-face back">
         <div class="fbi-real-scan">
-          <img src="public/images/fbi-vault/hoover-letter-1921-10-23.jpg" alt="FBI Vault: letter signed W. J. Burns, Director, to Edward J. Brennan, October 1921">
+          <img src="public/images/fbi-vault/hoover-letter-1921-10-23.jpg" alt="FBI Vault: letter signed W. J. Burns, Director, to Edward J. Brennan, October 1921, about a criminal libel case brought by Cyril Briggs against Marcus Garvey">
           <div class="scan-caption">
             ★ The actual file ★
-            <em>W. J. Burns, Director, to Edward J. Brennan · October 1921 · File 190-1781-6 · Public domain</em>
+            <em>W. J. Burns, Director, to Edward J. Brennan, October 1921, about the criminal libel case Cyril Briggs brought against Garvey. File 190-1781-6. Public domain.</em>
           </div>
         </div>
       </div>
@@ -1017,9 +1022,10 @@
   <!-- Garvey prison letter layer — warm sepia on parchment -->
   <div class="letter-layer" id="letter-layer">
     <div class="letter-paper">
-      <div class="letter-header">Atlanta Federal Penitentiary · February 1925</div>
+      <div class="letter-header">Atlanta Federal Penitentiary · February 1925
+        <span class="letter-context">Garvey was sentenced to five years for mail fraud on June 21, 1923, and jailed that summer. He was taken into custody again about February 5, 1925.</span>
+      </div>
       <div class="letter-body" id="letter-body"></div>
-      <div class="letter-signature" id="letter-signature">Marcus</div>
       <div class="letter-source">
         First Message to the Negroes of the World from Atlanta Prison · Feb. 10, 1925<br>
         from <em>Philosophy and Opinions of Marcus Garvey</em>, Vol. II<br>
@@ -1032,7 +1038,7 @@
   <div class="phonograph" id="phonograph">
     <div class="phono-label">
       ★ His Voice ★
-      <em>1921 phonograph</em>
+      <em>1921 recording · our drawing</em>
     </div>
     <svg viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
       <!-- Base -->
@@ -1059,31 +1065,33 @@
   <!-- Captions layer — live transcript of the 1921 phonograph recording
        Text source: Wikisource, public domain -->
   <div class="captions" id="captions" aria-live="polite">
-    <span class="speaker">★ Marcus Garvey · 1921 phonograph · transcript via Wikisource</span>
-    <span id="caption-text">Fellow citizens of Africa, I greet you…</span>
+    <span class="speaker">★ Marcus Garvey · 1921 phonograph · transcript via Wikisource, corrected by ear</span>
+    <span id="caption-text"></span>
   </div>
 
   <!-- Keyboard hint -->
   <div class="keyboard-hint">
-    <kbd>Esc</kbd> to exit · <kbd>Space</kbd> to pause
+    <button type="button" id="pause-btn">Pause sound</button>
   </div>
 
   <!-- Final reveal — the CTA sits for the rest of the piece -->
   <div class="final" id="final">
-    <div class="voyage" id="final-voyage">The voyage departs in '27.</div>
-    <div class="grab" id="final-grab">Grab your ticket.</div>
+    <div class="voyage" id="final-voyage">The voyage continues.</div>
     <div class="ship-reveal" id="final-ship">
       <img src="public/images/ss_yarmouth_1923.jpg" alt="Real-photo postcard: the SS Yarmouth crowded with passengers, captioned YARMOUTH OWNED AND MANNED BY COLORED MEN, with an inset portrait of Capt. Cockburn">
       <div class="ship-caption">
-        SS Yarmouth · advertised by the BSL as the SS Frederick Douglass · inset: Capt. Joshua Cockburn · c. 1920
+        SS Yarmouth, first ship of the Black Star Line. She sailed for Cuba on November 23, 1919. Inset: Capt. Joshua Cockburn.
         <span class="ship-source">
-          Real-photo postcard · "Photo by D Seeger, 622 South St, Phila" (printed on the card) · via Wikimedia Commons
+          Real-photo postcard, c. 1920 · "Photo by D Seeger, 622 South St, Phila" (printed on the card) · via Wikimedia Commons
         </span>
       </div>
     </div>
-    <div class="date" id="final-coming">
-      ★ <em>The Living Archive</em> · built session by session ★
-    </div>
+    <nav class="doors" id="final-coming" aria-label="Keep going">
+      <a href="/sam/">Search the archive</a>
+      <a href="/voyage/">Walk Garvey's Harlem</a>
+      <a href="https://blackstarchive.com">Visit Black Star Archive</a>
+    </nav>
+    <div class="made-by" id="final-credit">Black Star Archive × Radical Imagination</div>
   </div>
 </div>
 
@@ -1112,16 +1120,15 @@ const stage = document.getElementById("stage")
 // peel away as Garvey's recording reaches key phrases.
 // ============================================================
 
-// The FBI report: VERBATIM from a real Bureau of Investigation report (verification sweep
+// The FBI report: EXCERPT, cuts marked ". . .", from a real Bureau of Investigation report (verification sweep
 // 2026-10-10). Andrew M. Battle, New York City, 7-3-23, re the 1 July 1923 protest meeting.
 // FBI Vault, Marcus Garvey file 190-1781-6, section 5A, p. 16, read off the page image.
 // An earlier version typed a reconstructed "composite" memo with invented redactions; removed.
 const FBI_REPORT = [
   { text: "IN RE: NEGRO RADICAL ACTIVITIES.\n\n", speed: 40 },
-  { text: "Today attended a mass protest meeting held at Liberty Hall, 120 West 138th Street, There were 2000 persons present, about two thirds of whom were West Indian Negroes.\n\n", speed: 22 },
-  { text: "A collection was taken up for the relief fund and $334.68 was realized.\n\n", speed: 24 },
-  { text: "Sherill said they were getting ready to fight for Garvey, and then read a petition which Garvey wants the members and friends to sign asking the President to let Garvey go free.\n\n", speed: 22 },
-  { text: "Andrew M. Battle", speed: 40 },
+  { text: "Today attended a mass protest meeting held at Liberty Hall, 120 West 138th Street, There were 2000 persons present, about two thirds of whom were West Indian Negroes. . . .\n\n", speed: 22 },
+  { text: "A collection was taken up for the relief fund and $334.68 was realized.\n\n. . .\n\n", speed: 24 },
+  { text: "Sherill said they were getting ready to fight for Garvey, and then read a petition which Garvey wants the members and friends to sign asking the President to let Garvey go free. . . .", speed: 22 },
 ]
 
 // ============================================================
@@ -1196,6 +1203,7 @@ function buildTypewriter(bodyEl, segments, onDone) {
     const char = text[charIdx]
     const textNode = document.createTextNode(char)
     bodyEl.insertBefore(textNode, cursor)
+    bodyEl.parentElement.scrollTop = bodyEl.parentElement.scrollHeight // short screens follow the typing
     charIdx++
 
     // Cold FBI typewriter click on each visible character
@@ -1241,6 +1249,7 @@ function buildLetter(bodyEl, segments, onDone) {
     const char = text[charIdx]
     const textNode = document.createTextNode(char)
     bodyEl.insertBefore(textNode, cursor)
+    bodyEl.parentElement.scrollTop = bodyEl.parentElement.scrollHeight // short screens follow the typing
     charIdx++
 
     const variance = Math.random() * 35 - 15
@@ -1306,24 +1315,24 @@ function runScene() {
 
   // 50s: letter layer fades in — Garvey's voice on paper arrives
   cue(50, () => {
+    stage.classList.add("letter-turn") // small screens show one paper at a time
     document.getElementById("letter-layer").classList.add("visible")
     buildLetter(
       document.getElementById("letter-body"),
-      LETTER,
-      () => {
-        document.getElementById("letter-signature").classList.add("visible")
-      }
+      LETTER
     )
   })
 
   // 95s: THE FLIP — FBI panel rotates to reveal the actual 1921
   // Burns letter (W. J. Burns, Director, Oct 1921). Both sides are real documents.
   cue(95, () => {
+    stage.classList.remove("letter-turn")
     document.getElementById("fbi-flipper").classList.add("flipped")
   })
 
   // 112s: FBI panel flips back — but now with redactions peeling
   cue(112, () => {
+    stage.classList.add("letter-turn")
     document.getElementById("fbi-flipper").classList.remove("flipped")
   })
 
@@ -1353,17 +1362,18 @@ function runScene() {
   cue(150, () => {
     document.getElementById("final").classList.add("visible")
   })
+  cue(153, () => { // the papers clear before the ending is read
+    for (const id of ["fbi-layer", "letter-layer", "parade-credit"]) document.getElementById(id).style.opacity = "0"
+  })
   cue(151, () => {
     document.getElementById("final-voyage").classList.add("show")
-  })
-  cue(154, () => {
-    document.getElementById("final-grab").classList.add("show")
   })
   cue(158, () => {
     document.getElementById("final-ship").classList.add("show")
   })
   cue(163, () => {
     document.getElementById("final-coming").classList.add("show")
+    document.getElementById("final-credit").classList.add("show")
   })
 
   // Progress bar animation
@@ -1451,46 +1461,81 @@ function carriageReturnSound() {
 // https://en.wikisource.org/wiki/Explanation_of_the_Objects_of_the_Universal_Negro_Improvement_Association
 // The recording is an abridged studio version (~3:44) of his longer
 // "Membership Appeal from Marcus Garvey to the Negro Citizens of New York."
-// Timestamps are approximate — auto-synced to audio.currentTime.
-// If a caption seems off by a second or two, it's because the original
-// audio has no standardized timing metadata. The WORDS are accurate; the
-// MOMENTS are best-effort.
+// Words: the Wikisource transcript, with two corrections heard by Mike on 2026-12-31: "succeeded in uniting" (was "took the lead in uniting") and "four million" (was "40 million"). Times: a Whisper word pass on this MP3 (2026-12-31).
+// The rest is not checked by ear; Whisper hears a few words differently from Wikisource.
 // ============================================================
 const CAPTION_CUES = [
-  { t: 0, text: "Fellow citizens of Africa, I greet you" },
-  { t: 4, text: "in the name of the Universal Negro Improvement Association" },
-  { t: 10, text: "and African Communities League of the World." },
-  { t: 16, text: "You may ask, what organization is that?" },
-  { t: 21, text: "It is for me to inform you that the Universal Negro Improvement Association" },
-  { t: 28, text: "is an organization that seeks to unite into one solid body" },
-  { t: 34, text: "the 400 million Negroes of the world;" },
-  { t: 39, text: "to link up the 50 million Negroes of the United States of America," },
-  { t: 47, text: "with the 20 million Negroes of the West Indies," },
-  { t: 53, text: "the 40 million Negroes of South and Central America" },
-  { t: 60, text: "with the 280 million Negroes of Africa," },
-  { t: 66, text: "for the purpose of bettering our industrial, commercial," },
-  { t: 72, text: "educational, social and political conditions." },
-  { t: 80, text: "As you are aware, the world in which we live today" },
-  { t: 86, text: "is divided into separate race groups and distinct nationalities." },
-  { t: 94, text: "Each race and each nationality is endeavoring to work out its own destiny" },
-  { t: 102, text: "to the exclusion of other races and other nationalities." },
-  { t: 110, text: "We hear the cry of England for the Englishman," },
-  { t: 115, text: "of France for the Frenchman, of Germany for the Germans…" },
-  { t: 122, text: "We of the Universal Negro Improvement Association" },
-  { t: 128, text: "are raising the cry of Africa for the Africans," },
-  { t: 134, text: "those at home and those abroad." },
-  { t: 139, text: "There are 400 million Africans in the world who have Negro blood" },
-  { t: 146, text: "coursing through their veins." },
-  { t: 151, text: "The great problem of the Negro for the last 500 years" },
-  { t: 157, text: "has been that of disunity." },
-  { t: 162, text: "No one or no organization ever took the lead in uniting the Negro race," },
-  { t: 170, text: "but within the last four years the Universal Negro Improvement Association" },
-  { t: 177, text: "has worked wonders in bringing together in one fold" },
-  { t: 183, text: "four million organized Negroes scattered in all parts of the world." },
-  { t: 192, text: "If anything praiseworthy is to be done, it must be done through unity." },
-  { t: 200, text: "And it is for that reason that the Universal Negro Improvement Association" },
-  { t: 208, text: "calls upon every Negro in the United States to rally to its standard." },
-  { t: 218, text: "— Marcus Garvey, 1921" },
+  { t: 0.0, text: "Fellow citizens of Africa, I greet you in the name" },
+  { t: 3.4, text: "of the Universal Negro Improvement Association and African Communities League of the World." },
+  { t: 9.2, text: "You may ask, what organization is that?" },
+  { t: 11.9, text: "It is for me to inform you that the Universal" },
+  { t: 14.2, text: "Negro Improvement Association is an organization that seeks to unite into" },
+  { t: 19.1, text: "one solid body the 400 million Negroes of the world;" },
+  { t: 22.8, text: "to link up the 50 million Negroes of the United States of America," },
+  { t: 26.6, text: "with the 20 million Negroes of the West Indies," },
+  { t: 28.9, text: "the 40 million Negroes of South and Central" },
+  { t: 30.8, text: "America with the 280 million Negroes of Africa," },
+  { t: 33.6, text: "for the purpose of bettering our industrial," },
+  { t: 37.0, text: "commercial, educational, social and political conditions." },
+  { t: 41.0, text: "As you are aware, the world in which we live" },
+  { t: 44.5, text: "today is divided into separate race groups and distinct nationalities." },
+  { t: 49.1, text: "Each race and each nationality is endeavoring to work out its" },
+  { t: 52.7, text: "own destiny to the exclusion of other races and other nationalities." },
+  { t: 56.4, text: "We hear the cry of England for the Englishman," },
+  { t: 59.9, text: "of France for the Frenchman, of Germany for the Germans," },
+  { t: 63.4, text: "of Ireland for the Irish, of Palestine for the Jews," },
+  { t: 67.0, text: "of Japan for the Japanese, of China for the Chinese." },
+  { t: 69.9, text: "We of the Universal Negro Improvement Association are" },
+  { t: 72.9, text: "raising the cry of Africa for the Africans," },
+  { t: 76.0, text: "those at home and those abroad." },
+  { t: 78.7, text: "There are 400 million Africans in the world" },
+  { t: 81.4, text: "who have Negro blood coursing through their veins." },
+  { t: 84.9, text: "And we believe that the time has come to unite these" },
+  { t: 88.1, text: "400 million people for the one common purpose of bettering their condition." },
+  { t: 93.3, text: "The great problem of the Negro for" },
+  { t: 95.3, text: "the last 500 years has been that of disunity." },
+  { t: 98.9, text: "No one or no organization ever succeeded" },
+  { t: 101.2, text: "in uniting the Negro race," },
+  { t: 103.9, text: "but within the last four years the Universal Negro Improvement Association" },
+  { t: 107.7, text: "has worked wonders in bringing together in one fold four million" },
+  { t: 112.3, text: "organized Negroes who are scattered in all parts of the world," },
+  { t: 115.7, text: "being in the 48 states of the American union," },
+  { t: 118.4, text: "all the West Indian Islands, and the countries" },
+  { t: 120.1, text: "of South and Central America and Africa." },
+  { t: 122.9, text: "These four million people are working to convert the rest" },
+  { t: 125.9, text: "of the 400 million scattered all over the world and it is for this purpose" },
+  { t: 129.9, text: "that we are asking you to join our ranks and to do" },
+  { t: 133.1, text: "the best you can to help us to bring about an emancipated race." },
+  { t: 137.8, text: "If anything praiseworthy is to be done," },
+  { t: 140.7, text: "it must be done through unity." },
+  { t: 142.6, text: "And it is for that reason that the Universal Negro Improvement Association" },
+  { t: 145.3, text: "calls upon every Negro in the United States to rally to its standard." },
+  { t: 149.2, text: "We want to unite the Negro race in this country." },
+  { t: 152.6, text: "We want every Negro to work for one common object," },
+  { t: 155.3, text: "that of building a nation of his" },
+  { t: 157.3, text: "own on the great continent of Africa." },
+  { t: 159.2, text: "That all Negroes all over the world are working" },
+  { t: 161.7, text: "for the establishment of a government in Africa means" },
+  { t: 164.5, text: "that it will be realized in another few years." },
+  { t: 167.1, text: "We want the moral and financial support" },
+  { t: 169.7, text: "of every Negro to make the dream a possibility." },
+  { t: 172.5, text: "Already this organization has established itself in Liberia," },
+  { t: 175.8, text: "West Africa, and has endeavored to do all that's possible to develop" },
+  { t: 179.3, text: "that Negro country to become a great industrial and commercial commonwealth." },
+  { t: 184.7, text: "Pioneers have been sent by this organization to Liberia" },
+  { t: 188.1, text: "and they are now laying the foundation upon which" },
+  { t: 190.7, text: "the 400 million Negroes of the world will build." },
+  { t: 193.7, text: "If you believe that the Negro has a soul," },
+  { t: 196.2, text: "if you believe that the Negro is a man," },
+  { t: 198.3, text: "if you believe the Negro was endowed with" },
+  { t: 200.2, text: "the senses commonly given to other men by the Creator," },
+  { t: 203.8, text: "then you must acknowledge that what other men have done," },
+  { t: 206.1, text: "Negroes can do." },
+  { t: 207.5, text: "We want to build up cities," },
+  { t: 209.6, text: "nations, governments, industries of our own in Africa," },
+  { t: 212.5, text: "so that we will be able to have the chance to rise" },
+  { t: 214.8, text: "from the lowest to the highest positions in the African commonwealth." },
+  { t: 219, text: "Marcus Garvey, 1921" },
 ]
 
 let captionInterval = null
@@ -1502,6 +1547,7 @@ function startCaptions() {
   let idx = 0
   captionInterval = setInterval(() => {
     const audioTime = audio.currentTime
+    if (audioTime < CAPTION_CUES[idx].t) idx = 0 // replayed from the start
     // Find the latest cue whose t <= current audio time
     while (idx < CAPTION_CUES.length - 1 && CAPTION_CUES[idx + 1].t <= audioTime) {
       idx++
@@ -1515,7 +1561,17 @@ function startCaptions() {
 // ============================================================
 // KEYBOARD CONTROLS
 // ============================================================
+function togglePause() {
+  if (audio.paused) audio.play().catch(() => {})
+  else audio.pause()
+}
+const pauseBtn = document.getElementById("pause-btn")
+pauseBtn.addEventListener("click", togglePause)
+audio.addEventListener("play", () => { pauseBtn.textContent = "Pause sound" })
+audio.addEventListener("pause", () => { pauseBtn.textContent = "Play sound" })
+
 document.addEventListener("keydown", (e) => {
+  if (e.target.closest("a, button") && e.key !== "Escape") return
   if (e.key === "Escape") {
     // Stop audio and return to gate
     audio.pause()
@@ -1524,11 +1580,7 @@ document.addEventListener("keydown", (e) => {
     window.location.reload()
   } else if (e.key === " " || e.code === "Space") {
     e.preventDefault()
-    if (audio.paused) {
-      audio.play().catch(() => {})
-    } else {
-      audio.pause()
-    }
+    if (gate.classList.contains("hidden")) togglePause()
   }
 })
 
@@ -1553,7 +1605,7 @@ gate.addEventListener("click", () => {
     runScene()
     startCaptions()
   }, 1200)
-})
+}, { once: true })
 
 // Click-anywhere fallback if audio was blocked
 document.getElementById("audio-warning").addEventListener("click", () => {
